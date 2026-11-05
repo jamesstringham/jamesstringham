@@ -1,7 +1,6 @@
 # Hi, I'm James 👋
-
-Computer Engineering student at Boise State University  
-Full stack engineer with a focus on AI systems and real-time applications  
+  
+AI Solutions Engineer with a focus on AI systems and real-time applications  
 
 ---
 
