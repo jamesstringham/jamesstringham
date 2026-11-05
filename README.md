@@ -7,7 +7,7 @@ AI Solutions Engineer with a focus on AI systems and real-time applications
 ## Projects
 
 ### AI Phone Assistant
-Real-time voice agent using Twilio, Azure Speech, and LangGraph to handle live phone calls, route user intent, and perform actions like appointment scheduling.
+Real-time voice agent using Twilio, Azure Speech, and LangGraph to handle live phone calls, route user intent, and perform actions like appointment scheduling. Also includes a rag system with ChromaDB.
 
 ### Syllabus Saver
 Full-stack web application that extracts assignments and deadlines from course syllabi using Azure OpenAI, with storage in Azure Blob Storage and Cosmos DB.
